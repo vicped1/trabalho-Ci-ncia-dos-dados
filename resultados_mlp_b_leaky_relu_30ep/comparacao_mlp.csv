@@ -1,0 +1,2 @@
+modelo,tempo_treino_segundos,epocas_treinadas,tamanho_checkpoint_mb,parametros,acuracia_teste,f1_macro_teste
+MLP-B,442.903936624527,30,144.52320957183838,12624970,0.4857142857142857,0.4682366169792216

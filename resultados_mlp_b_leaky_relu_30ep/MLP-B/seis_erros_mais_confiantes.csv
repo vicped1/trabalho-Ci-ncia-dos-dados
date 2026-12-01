@@ -1,0 +1,7 @@
+caminho,classe,classe_id,grupo_hash,fold,split,classe_real_id,classe_prevista_id,classe_prevista,confianca,correto
+C:\Users\pc\Desktop\mlp\dataset\river\river_289.jpg,river,8,de8a328c1a67f4b1a8963b15c53e31108dbeddf653c1c92f52632c97cd7be6dc,1,teste,8,4,desert,0.9300654530525208,False
+C:\Users\pc\Desktop\mlp\dataset\river\river_310.jpg,river,8,4db6659b24cee8fca77ad31f3594c5a45228796eab29c1b5943deff906df615d,1,teste,8,4,desert,0.759430468082428,False
+C:\Users\pc\Desktop\mlp\dataset\circular_farmland\circular_farmland_499.jpg,circular_farmland,2,d5e9e62cc6d98f70bd1f206e6577bd24401595bbf48cc2218379c14863e9465d,0,teste,2,8,river,0.7388392686843872,False
+C:\Users\pc\Desktop\mlp\dataset\harbor\harbor_279.jpg,harbor,6,a49ed873007adf8cc6ac7d249e81bad9546d7d1c0000602750163e73097d201e,2,teste,6,1,beach,0.7103825807571411,False
+C:\Users\pc\Desktop\mlp\dataset\circular_farmland\circular_farmland_516.jpg,circular_farmland,2,acc0928c6bf1f6dda37845980cfaeab4b79b0ffbd25fc62820b07a3c13fabc07,1,teste,2,1,beach,0.7091772556304932,False
+C:\Users\pc\Desktop\mlp\dataset\airport\airport_558.jpg,airport,0,31d716b1a3453281306704d9c9d734e803742297700622099434ff58dadd9944,0,teste,0,1,beach,0.69862961769104,False

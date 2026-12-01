@@ -1,0 +1,11 @@
+,airport,beach,circular_farmland,dense_residential,desert,forest,harbor,mountain,river,storage_tank
+airport,30,6,11,7,4,0,4,1,3,39
+beach,13,48,10,3,5,0,10,1,4,11
+circular_farmland,8,3,72,1,3,4,0,3,8,3
+dense_residential,8,0,8,77,0,0,3,2,0,7
+desert,0,0,2,1,99,0,0,0,0,3
+forest,0,0,2,3,0,93,1,1,5,0
+harbor,1,5,5,20,0,0,65,1,5,3
+mountain,2,0,31,11,21,17,4,9,0,10
+river,7,3,20,7,4,14,13,0,35,2
+storage_tank,7,2,6,18,3,0,1,1,0,67
