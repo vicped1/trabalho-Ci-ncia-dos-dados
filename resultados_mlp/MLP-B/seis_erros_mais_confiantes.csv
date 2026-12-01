@@ -1,0 +1,7 @@
+caminho,classe,classe_id,grupo_hash,fold,split,classe_real_id,classe_prevista_id,classe_prevista,confianca,correto
+C:\Users\pc\Desktop\mlp\dataset\storage_tank\storage_tank_699.jpg,storage_tank,9,7d660efde515c5de3eeb48f17f31d1660dd9c981e64a7db9a0b782ffe189ff8d,2,teste,9,2,circular_farmland,0.10188508033752441,False
+C:\Users\pc\Desktop\mlp\dataset\storage_tank\storage_tank_534.jpg,storage_tank,9,0c57d9c9937371833ca1d5d64b93de8ee27cb875e42ae7690c7280f2a4f4ee40,2,teste,9,2,circular_farmland,0.10188508033752441,False
+C:\Users\pc\Desktop\mlp\dataset\storage_tank\storage_tank_519.jpg,storage_tank,9,e6cc0bf1a5baaceb7fa72eab78600144ad0c2fc55b08c6d51a9bd57cbba9ed90,1,teste,9,2,circular_farmland,0.10188508033752441,False
+C:\Users\pc\Desktop\mlp\dataset\storage_tank\storage_tank_513.jpg,storage_tank,9,a7663c0a1de7bb22413fd77d92b16897851db0dcfe97d9707e12eb6d6a7dee8f,1,teste,9,2,circular_farmland,0.10188508033752441,False
+C:\Users\pc\Desktop\mlp\dataset\storage_tank\storage_tank_508.jpg,storage_tank,9,25a34b8d6c3984789331106a030d54f4e87c10b980c96db776cffea72c3854bb,0,teste,9,2,circular_farmland,0.10188508033752441,False
+C:\Users\pc\Desktop\mlp\dataset\storage_tank\storage_tank_501.jpg,storage_tank,9,d6258030949aab21444255dbc787c481ec044361e0f3ba6366078d65aa48b32a,2,teste,9,2,circular_farmland,0.10188508033752441,False

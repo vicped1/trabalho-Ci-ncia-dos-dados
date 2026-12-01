@@ -1,0 +1,14 @@
+,precision,recall,f1-score,support
+airport,0.0,0.0,0.0,105.0
+beach,0.0,0.0,0.0,105.0
+circular_farmland,0.0,0.0,0.0,105.0
+dense_residential,0.0,0.0,0.0,105.0
+desert,0.0,0.0,0.0,105.0
+forest,0.1,1.0,0.18181818181818182,105.0
+harbor,0.0,0.0,0.0,105.0
+mountain,0.0,0.0,0.0,105.0
+river,0.0,0.0,0.0,105.0
+storage_tank,0.0,0.0,0.0,105.0
+accuracy,0.1,0.1,0.1,0.1
+macro avg,0.01,0.1,0.01818181818181818,1050.0
+weighted avg,0.01,0.1,0.01818181818181818,1050.0
