@@ -1,0 +1,7 @@
+caminho,classe,classe_id,grupo_hash,fold,split,classe_real_id,classe_prevista_id,classe_prevista,confianca,correto
+C:\Users\pc\Desktop\mlp\dataset\circular_farmland\circular_farmland_338.jpg,circular_farmland,2,5e6a360f6d81a5e19c0c9d8d08d58783270c4d035355a86db41324324d277989,0,teste,2,5,forest,0.10066216439008713,False
+C:\Users\pc\Desktop\mlp\dataset\airport\airport_006.jpg,airport,0,4534fbd981512b5c57db9d75d7d5c4657b3e05fc51f6587c90cd7721e4ccb1f0,0,teste,0,2,circular_farmland,0.1003904715180397,False
+C:\Users\pc\Desktop\mlp\dataset\storage_tank\storage_tank_699.jpg,storage_tank,9,7d660efde515c5de3eeb48f17f31d1660dd9c981e64a7db9a0b782ffe189ff8d,2,teste,9,2,circular_farmland,0.1003904715180397,False
+C:\Users\pc\Desktop\mlp\dataset\storage_tank\storage_tank_545.jpg,storage_tank,9,ab024c27d3788eb3baf63ffc27dc2c9d04847209b6b933755caed968001fa169,0,teste,9,2,circular_farmland,0.1003904715180397,False
+C:\Users\pc\Desktop\mlp\dataset\airport\airport_008.jpg,airport,0,6722622e314dca6c66d45040823c862925aa210f90780cb37a00ebdf3cf32a49,2,teste,0,2,circular_farmland,0.1003904715180397,False
+C:\Users\pc\Desktop\mlp\dataset\airport\airport_010.jpg,airport,0,a78e621210f67ba5bb16b7c3fe42d68b024ff31c2b70fa8d99a4c14af27d4b5b,1,teste,0,2,circular_farmland,0.1003904715180397,False

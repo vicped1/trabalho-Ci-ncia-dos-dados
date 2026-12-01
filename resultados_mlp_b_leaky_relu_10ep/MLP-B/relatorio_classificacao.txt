@@ -1,0 +1,16 @@
+                   precision    recall  f1-score   support
+
+          airport       0.10      0.04      0.06       105
+            beach       0.22      0.27      0.24       105
+circular_farmland       0.37      0.46      0.41       105
+dense_residential       0.00      0.00      0.00       105
+           desert       0.60      0.97      0.74       105
+           forest       0.81      0.20      0.32       105
+           harbor       0.50      0.04      0.07       105
+         mountain       0.33      0.10      0.16       105
+            river       0.31      0.77      0.44       105
+     storage_tank       0.30      0.73      0.43       105
+
+         accuracy                           0.36      1050
+        macro avg       0.35      0.36      0.29      1050
+     weighted avg       0.35      0.36      0.29      1050

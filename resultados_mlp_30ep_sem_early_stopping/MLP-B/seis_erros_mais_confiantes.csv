@@ -1,0 +1,7 @@
+caminho,classe,classe_id,grupo_hash,fold,split,classe_real_id,classe_prevista_id,classe_prevista,confianca,correto
+C:\Users\pc\Desktop\mlp\dataset\dense_residential\dense_residential_192.jpg,dense_residential,3,27584ebd2a42b8fd18842be1ddf5ef25a05dae4225efcfef0399631ba8de0f5b,2,teste,3,1,beach,0.10119221359491348,False
+C:\Users\pc\Desktop\mlp\dataset\storage_tank\storage_tank_043.jpg,storage_tank,9,f9410d74f87200fa4fd542de176016a074346291f0871e5ca3829eda1e0a6fa8,2,teste,9,6,harbor,0.10079575330018997,False
+C:\Users\pc\Desktop\mlp\dataset\harbor\harbor_544.jpg,harbor,6,3d94d77976299e9f2382267a5cd1321db3d1f75cd1c166318806649c92c62ce2,1,teste,6,2,circular_farmland,0.10038220137357712,False
+C:\Users\pc\Desktop\mlp\dataset\harbor\harbor_151.jpg,harbor,6,149eb27d7293e2023b673df8bc1010164af50a9ba0ed95b2fd7261b73ec14e31,1,teste,6,3,dense_residential,0.10036937892436981,False
+C:\Users\pc\Desktop\mlp\dataset\harbor\harbor_245.jpg,harbor,6,3c71c052052c494274046afdb9092c5773db1efc6006f671100f6cc20d35572f,2,teste,6,2,circular_farmland,0.10036581009626389,False
+C:\Users\pc\Desktop\mlp\dataset\airport\airport_010.jpg,airport,0,a78e621210f67ba5bb16b7c3fe42d68b024ff31c2b70fa8d99a4c14af27d4b5b,1,teste,0,2,circular_farmland,0.1003575548529625,False

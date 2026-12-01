@@ -1,0 +1,7 @@
+caminho,classe,classe_id,grupo_hash,fold,split,classe_real_id,classe_prevista_id,classe_prevista,confianca,correto
+C:\Users\pc\Desktop\mlp\dataset\river\river_289.jpg,river,8,de8a328c1a67f4b1a8963b15c53e31108dbeddf653c1c92f52632c97cd7be6dc,1,teste,8,4,desert,0.8725313544273376,False
+C:\Users\pc\Desktop\mlp\dataset\river\river_310.jpg,river,8,4db6659b24cee8fca77ad31f3594c5a45228796eab29c1b5943deff906df615d,1,teste,8,4,desert,0.8617700338363647,False
+C:\Users\pc\Desktop\mlp\dataset\mountain\mountain_577.jpg,mountain,7,4d6cc99d8dc278736c7a6887abde99fd4cc41f00d31f197ce09bc22c917d769b,2,teste,7,4,desert,0.6864041686058044,False
+C:\Users\pc\Desktop\mlp\dataset\mountain\mountain_259.jpg,mountain,7,ebfd8de99cadab78a10523e0028b8fded18ced9430ea452295a3d79db5813a3a,0,teste,7,4,desert,0.6852031350135803,False
+C:\Users\pc\Desktop\mlp\dataset\mountain\mountain_005.jpg,mountain,7,ffd7e6c49d023b2c87934750a8f91b533a3d5c1633eeab271c5cce3feddadc3e,0,teste,7,4,desert,0.6844015717506409,False
+C:\Users\pc\Desktop\mlp\dataset\mountain\mountain_292.jpg,mountain,7,e0895e1a85d7a854b4366a16f9bf7fea931f0f30712d8cc324e5369fc48b0d4d,2,teste,7,4,desert,0.6540088057518005,False

@@ -1,0 +1,7 @@
+caminho,classe,classe_id,grupo_hash,fold,split,classe_real_id,classe_prevista_id,classe_prevista,confianca,correto
+C:\Users\pc\Desktop\mlp\dataset\beach\beach_255.jpg,beach,1,af55bb89d8492060fa907628bed3c2fe5f4d4eb4a35649b63474c5beb090b022,0,teste,1,6,harbor,0.10080815851688385,False
+C:\Users\pc\Desktop\mlp\dataset\harbor\harbor_544.jpg,harbor,6,3d94d77976299e9f2382267a5cd1321db3d1f75cd1c166318806649c92c62ce2,1,teste,6,5,forest,0.10066717863082886,False
+C:\Users\pc\Desktop\mlp\dataset\storage_tank\storage_tank_647.jpg,storage_tank,9,c21af726677c64e9eff64783d71ba85e22d81701071a3480d18e2ff17df05b65,1,teste,9,5,forest,0.10033830255270004,False
+C:\Users\pc\Desktop\mlp\dataset\airport\airport_008.jpg,airport,0,6722622e314dca6c66d45040823c862925aa210f90780cb37a00ebdf3cf32a49,2,teste,0,5,forest,0.10031148046255112,False
+C:\Users\pc\Desktop\mlp\dataset\airport\airport_010.jpg,airport,0,a78e621210f67ba5bb16b7c3fe42d68b024ff31c2b70fa8d99a4c14af27d4b5b,1,teste,0,5,forest,0.10031148046255112,False
+C:\Users\pc\Desktop\mlp\dataset\airport\airport_011.jpg,airport,0,7d8ce9641bb0c9f573798c4a702ba1ae4db3131fb025bef98d6d2595cdb09856,0,teste,0,5,forest,0.10031148046255112,False

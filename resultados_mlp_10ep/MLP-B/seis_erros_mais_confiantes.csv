@@ -1,0 +1,7 @@
+caminho,classe,classe_id,grupo_hash,fold,split,classe_real_id,classe_prevista_id,classe_prevista,confianca,correto
+C:\Users\pc\Desktop\mlp\dataset\beach\beach_420.jpg,beach,1,e55210ae34f1ae8076269704e62fd4f5c82b32160503d0718a8b17c70d3bf58e,2,teste,1,8,river,0.10677500069141388,False
+C:\Users\pc\Desktop\mlp\dataset\beach\beach_281.jpg,beach,1,58514f29ed0b1b8060c3e72bc9dc82f00471f914e20d3b5193a22e7a26802f17,0,teste,1,8,river,0.10503585636615753,False
+C:\Users\pc\Desktop\mlp\dataset\beach\beach_243.jpg,beach,1,c57f4a5a545b3d0910a743c528518fb8ff59d5d989e8ddb032dbc44ddd37b461,1,teste,1,8,river,0.10489005595445633,False
+C:\Users\pc\Desktop\mlp\dataset\beach\beach_228.jpg,beach,1,013f19e4b359ddc457a61c55ac1ad10eabacbaa10e46196c2d7ebc2c203413f1,2,teste,1,8,river,0.1048583984375,False
+C:\Users\pc\Desktop\mlp\dataset\beach\beach_021.jpg,beach,1,a540eb38a04b2f84979c85e86eed452eea0dbc50739d9bfe193dafe6b7b8c697,0,teste,1,8,river,0.10461990535259247,False
+C:\Users\pc\Desktop\mlp\dataset\beach\beach_199.jpg,beach,1,29689093c37ddaf2f3a4ba182c2c4786f88fc76d43c2e964dbc8d5f66ee4bc03,0,teste,1,8,river,0.10421755164861679,False
