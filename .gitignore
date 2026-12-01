@@ -6,3 +6,7 @@
 .venv/
 __pycache__/
 *.pyc
+
+# Datasets
+dataset/
+NWPU-RESISC45/
